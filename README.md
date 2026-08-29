@@ -12,3 +12,4 @@ Made a ton of ui changes, originally was a bit broken due to me not really knowi
 
 Got all of my personal and Hack Club related projects up there + a logbook using cloudflare!
 
+In terms of ai, was really struggling tto get the logbook working so had Claude set it up with a Cloudflare D1 databse attached to this site. 
